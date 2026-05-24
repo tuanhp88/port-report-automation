@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+.next/
+out/
+dist/
+dist-*/
+build/
+*.tsbuildinfo
+
+# Worker artifacts
+worker/khp-worker.exe
+worker/__pycache__/
+*.pyc
+*.pyo
+
+# Local config / state
+.env
+.env.local
+.vercel
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Tooling caches
+.codegraph/
+.claude-backups/
+.gitnexus/
+
+# Test artifacts
+state-test-inputs.json
